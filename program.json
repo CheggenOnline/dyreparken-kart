@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "updated": "2026-11-28T12:05:12.476Z",
+ "date": "2026-11-29",
+ "updated": "2026-11-29T12:18:12.434Z",
  "entries": [
   {
    "title": "En skinnende stjernekonsert med Klara og Gaute",
@@ -41,7 +41,7 @@
    "weather": true
   },
   {
-   "title": "Gaupe",
+   "title": "Ulv",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -110,36 +110,11 @@
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "entries": [
    {
-    "title": "En skinnende stjernekonsert med Klara og Gaute",
+    "title": "Dyrene på KuToppen",
     "venue": "KuToppen",
-    "category": "Underholdning",
-    "times": [
-     {
-      "from": "12:00",
-      "to": "12:20"
-     },
-     {
-      "from": "13:00",
-      "to": "13:20"
-     },
-     {
-      "from": "14:00",
-      "to": "14:20"
-     },
-     {
-      "from": "15:00",
-      "to": "15:20"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Løve",
-    "venue": "Afrika",
     "category": "Dyrepresentasjoner",
     "times": [
      {
@@ -148,67 +123,16 @@
      }
     ],
     "ticket": false,
-    "weather": true
-   },
-   {
-    "title": "Ulv",
-    "venue": "Nordisk Villmark",
-    "category": "Dyrepresentasjoner",
-    "times": [
-     {
-      "from": "12:15",
-      "to": "12:30"
-     }
-    ],
-    "ticket": false,
     "weather": false
    },
    {
-    "title": "Tiger",
-    "venue": "Asia",
+    "title": "Oter",
+    "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
      {
       "from": "13:00",
       "to": "13:15"
-     }
-    ],
-    "ticket": false,
-    "weather": true
-   },
-   {
-    "title": "Møt Klara og Gaute",
-    "venue": "KuToppen",
-    "category": "Underholdning",
-    "times": [
-     {
-      "from": "11:00",
-      "to": "11:20"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "En skinnende stjernekonsert med Klara og Gaute",
-    "venue": "KuToppen",
-    "category": "Underholdning",
-    "times": [
-     {
-      "from": "12:00",
-      "to": "12:20"
-     },
-     {
-      "from": "13:00",
-      "to": "13:20"
-     },
-     {
-      "from": "14:00",
-      "to": "14:20"
-     },
-     {
-      "from": "15:00",
-      "to": "15:20"
      }
     ],
     "ticket": false,
