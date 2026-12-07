@@ -1,35 +1,10 @@
 {
- "date": "2026-12-06",
- "updated": "2026-12-06T12:19:30.418Z",
+ "date": "2026-12-07",
+ "updated": "2026-12-07T13:57:26.416Z",
  "entries": [
   {
-   "title": "En skinnende stjernekonsert med Klara og Gaute",
+   "title": "Dyrene på KuToppen",
    "venue": "KuToppen",
-   "category": "Underholdning",
-   "times": [
-    {
-     "from": "12:00",
-     "to": "12:20"
-    },
-    {
-     "from": "13:00",
-     "to": "13:20"
-    },
-    {
-     "from": "14:00",
-     "to": "14:20"
-    },
-    {
-     "from": "15:00",
-     "to": "15:20"
-    }
-   ],
-   "ticket": false,
-   "weather": false
-  },
-  {
-   "title": "Løve",
-   "venue": "Afrika",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -38,24 +13,11 @@
     }
    ],
    "ticket": false,
-   "weather": true
-  },
-  {
-   "title": "Ulv",
-   "venue": "Nordisk Villmark",
-   "category": "Dyrepresentasjoner",
-   "times": [
-    {
-     "from": "12:15",
-     "to": "12:30"
-    }
-   ],
-   "ticket": false,
    "weather": false
   },
   {
-   "title": "Tiger",
-   "venue": "Asia",
+   "title": "Oter",
+   "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -64,75 +26,37 @@
     }
    ],
    "ticket": false,
-   "weather": true
-  },
-  {
-   "title": "Møt Klara og Gaute",
-   "venue": "KuToppen",
-   "category": "Underholdning",
-   "times": [
-    {
-     "from": "11:00",
-     "to": "11:20"
-    }
-   ],
-   "ticket": false,
-   "weather": false
-  },
-  {
-   "title": "En skinnende stjernekonsert med Klara og Gaute",
-   "venue": "KuToppen",
-   "category": "Underholdning",
-   "times": [
-    {
-     "from": "12:00",
-     "to": "12:20"
-    },
-    {
-     "from": "13:00",
-     "to": "13:20"
-    },
-    {
-     "from": "14:00",
-     "to": "14:20"
-    },
-    {
-     "from": "15:00",
-     "to": "15:20"
-    }
-   ],
-   "ticket": false,
    "weather": false
   }
  ],
  "hours": {
-  "dyreparken": "10:00–16:00",
+  "dyreparken": "10:00–15:00",
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "entries": [
    {
-    "title": "Dyrene på KuToppen",
-    "venue": "KuToppen",
-    "category": "Dyrepresentasjoner",
-    "times": [
-     {
-      "from": "10:30",
-      "to": "10:45"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Oter",
+    "title": "Jerv",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
      {
       "from": "13:00",
       "to": "13:15"
+     }
+    ],
+    "ticket": false,
+    "weather": false
+   },
+   {
+    "title": "Møt et av dyrene i Terrariet",
+    "venue": "Terrariet",
+    "category": "Dyrepresentasjoner",
+    "times": [
+     {
+      "from": "14:00",
+      "to": "14:15"
      }
     ],
     "ticket": false,
