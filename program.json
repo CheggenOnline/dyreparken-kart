@@ -1,23 +1,23 @@
 {
- "date": "2026-12-14",
- "updated": "2026-12-14T19:48:42.611Z",
+ "date": "2026-12-16",
+ "updated": "2026-12-15T23:34:02.513Z",
  "entries": [
   {
-   "title": "Dyrene på KuToppen",
-   "venue": "KuToppen",
+   "title": "Kamel",
+   "venue": "Dyreparken",
    "category": "Dyrepresentasjoner",
    "times": [
     {
-     "from": "10:30",
-     "to": "10:45"
+     "from": "12:15",
+     "to": "12:30"
     }
    ],
    "ticket": false,
    "weather": false
   },
   {
-   "title": "Oter",
-   "venue": "Nordisk Villmark",
+   "title": "Sjimpanse",
+   "venue": "Dyreparken",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -26,7 +26,7 @@
     }
    ],
    "ticket": false,
-   "weather": false
+   "weather": true
   }
  ],
  "hours": {
@@ -34,11 +34,24 @@
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "entries": [
    {
-    "title": "Jerv",
-    "venue": "Nordisk Villmark",
+    "title": "Møt et av dyrene i Terrariet",
+    "venue": "Terrariet",
+    "category": "Dyrepresentasjoner",
+    "times": [
+     {
+      "from": "10:30",
+      "to": "10:45"
+     }
+    ],
+    "ticket": false,
+    "weather": false
+   },
+   {
+    "title": "Orangutang (værforbehold)",
+    "venue": "Asia",
     "category": "Dyrepresentasjoner",
     "times": [
      {
@@ -47,20 +60,7 @@
      }
     ],
     "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Møt et av dyrene i Terrariet",
-    "venue": "Terrariet",
-    "category": "Dyrepresentasjoner",
-    "times": [
-     {
-      "from": "14:00",
-      "to": "14:15"
-     }
-    ],
-    "ticket": false,
-    "weather": false
+    "weather": true
    }
   ],
   "hours": null
