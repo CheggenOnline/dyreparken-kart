@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "updated": "2026-12-19T09:30:11.508Z",
+ "date": "2026-12-20",
+ "updated": "2026-12-20T09:37:53.655Z",
  "entries": [
   {
    "title": "En skinnende stjernekonsert med Klara og Gaute",
@@ -41,7 +41,7 @@
    "weather": false
   },
   {
-   "title": "Gaupe",
+   "title": "Ulv",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -54,8 +54,8 @@
    "weather": false
   },
   {
-   "title": "Tiger",
-   "venue": "Asia",
+   "title": "Løve",
+   "venue": "Afrika",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -110,48 +110,10 @@
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "entries": [
    {
-    "title": "En skinnende stjernekonsert med Klara og Gaute",
-    "venue": "KuToppen",
-    "category": "Underholdning",
-    "times": [
-     {
-      "from": "12:00",
-      "to": "12:20"
-     },
-     {
-      "from": "13:00",
-      "to": "13:20"
-     },
-     {
-      "from": "14:00",
-      "to": "14:20"
-     },
-     {
-      "from": "15:00",
-      "to": "15:20"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Møt et av dyrene i Terrariet",
-    "venue": "Terrariet",
-    "category": "Dyrepresentasjoner",
-    "times": [
-     {
-      "from": "10:30",
-      "to": "10:45"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Ulv",
+    "title": "Gaupe",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
@@ -164,8 +126,8 @@
     "weather": false
    },
    {
-    "title": "Løve",
-    "venue": "Afrika",
+    "title": "Tiger",
+    "venue": "Asia",
     "category": "Dyrepresentasjoner",
     "times": [
      {
@@ -175,44 +137,6 @@
     ],
     "ticket": false,
     "weather": true
-   },
-   {
-    "title": "Møt Klara og Gaute",
-    "venue": "KuToppen",
-    "category": "Underholdning",
-    "times": [
-     {
-      "from": "11:00",
-      "to": "11:20"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "En skinnende stjernekonsert med Klara og Gaute",
-    "venue": "KuToppen",
-    "category": "Underholdning",
-    "times": [
-     {
-      "from": "12:00",
-      "to": "12:20"
-     },
-     {
-      "from": "13:00",
-      "to": "13:20"
-     },
-     {
-      "from": "14:00",
-      "to": "14:20"
-     },
-     {
-      "from": "15:00",
-      "to": "15:20"
-     }
-    ],
-    "ticket": false,
-    "weather": false
    }
   ],
   "hours": null
