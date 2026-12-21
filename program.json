@@ -1,47 +1,9 @@
 {
- "date": "2026-12-20",
- "updated": "2026-12-20T09:37:53.655Z",
+ "date": "2026-12-21",
+ "updated": "2026-12-21T10:58:52.213Z",
  "entries": [
   {
-   "title": "En skinnende stjernekonsert med Klara og Gaute",
-   "venue": "KuToppen",
-   "category": "Underholdning",
-   "times": [
-    {
-     "from": "12:00",
-     "to": "12:20"
-    },
-    {
-     "from": "13:00",
-     "to": "13:20"
-    },
-    {
-     "from": "14:00",
-     "to": "14:20"
-    },
-    {
-     "from": "15:00",
-     "to": "15:20"
-    }
-   ],
-   "ticket": false,
-   "weather": false
-  },
-  {
-   "title": "Møt et av dyrene i Terrariet",
-   "venue": "Terrariet",
-   "category": "Dyrepresentasjoner",
-   "times": [
-    {
-     "from": "10:30",
-     "to": "10:45"
-    }
-   ],
-   "ticket": false,
-   "weather": false
-  },
-  {
-   "title": "Ulv",
+   "title": "Gaupe",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -54,8 +16,8 @@
    "weather": false
   },
   {
-   "title": "Løve",
-   "venue": "Afrika",
+   "title": "Tiger",
+   "venue": "Asia",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -65,55 +27,30 @@
    ],
    "ticket": false,
    "weather": true
-  },
-  {
-   "title": "Møt Klara og Gaute",
-   "venue": "KuToppen",
-   "category": "Underholdning",
-   "times": [
-    {
-     "from": "11:00",
-     "to": "11:20"
-    }
-   ],
-   "ticket": false,
-   "weather": false
-  },
-  {
-   "title": "En skinnende stjernekonsert med Klara og Gaute",
-   "venue": "KuToppen",
-   "category": "Underholdning",
-   "times": [
-    {
-     "from": "12:00",
-     "to": "12:20"
-    },
-    {
-     "from": "13:00",
-     "to": "13:20"
-    },
-    {
-     "from": "14:00",
-     "to": "14:20"
-    },
-    {
-     "from": "15:00",
-     "to": "15:20"
-    }
-   ],
-   "ticket": false,
-   "weather": false
   }
  ],
  "hours": {
-  "dyreparken": "10:00–16:00",
+  "dyreparken": "10:00–15:00",
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "entries": [
    {
-    "title": "Gaupe",
+    "title": "Møt et av dyrene i Terrariet",
+    "venue": "Terrariet",
+    "category": "Dyrepresentasjoner",
+    "times": [
+     {
+      "from": "10:30",
+      "to": "10:45"
+     }
+    ],
+    "ticket": false,
+    "weather": false
+   },
+   {
+    "title": "Oter",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
@@ -139,6 +76,9 @@
     "weather": true
    }
   ],
-  "hours": null
+  "hours": {
+   "dyreparken": "10:00–15:00",
+   "badelandet": null
+  }
  }
 }
