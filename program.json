@@ -1,9 +1,22 @@
 {
- "date": "2026-12-21",
- "updated": "2026-12-21T10:58:52.213Z",
+ "date": "2026-12-22",
+ "updated": "2026-12-22T10:39:28.234Z",
  "entries": [
   {
-   "title": "Gaupe",
+   "title": "Møt et av dyrene i Terrariet",
+   "venue": "Terrariet",
+   "category": "Dyrepresentasjoner",
+   "times": [
+    {
+     "from": "10:30",
+     "to": "10:45"
+    }
+   ],
+   "ticket": false,
+   "weather": false
+  },
+  {
+   "title": "Oter",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -34,23 +47,10 @@
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "entries": [
    {
-    "title": "Møt et av dyrene i Terrariet",
-    "venue": "Terrariet",
-    "category": "Dyrepresentasjoner",
-    "times": [
-     {
-      "from": "10:30",
-      "to": "10:45"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Oter",
+    "title": "Jerv",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
@@ -63,8 +63,8 @@
     "weather": false
    },
    {
-    "title": "Tiger",
-    "venue": "Asia",
+    "title": "Løve",
+    "venue": "Afrika",
     "category": "Dyrepresentasjoner",
     "times": [
      {
