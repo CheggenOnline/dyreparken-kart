@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
- "updated": "2026-12-23T10:37:06.407Z",
+ "date": "2026-12-24",
+ "updated": "2026-12-24T11:01:25.678Z",
  "entries": [
   {
-   "title": "Jerv",
+   "title": "Oter",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -14,28 +14,28 @@
    ],
    "ticket": false,
    "weather": false
-  },
-  {
-   "title": "Løve",
-   "venue": "Afrika",
-   "category": "Dyrepresentasjoner",
-   "times": [
-    {
-     "from": "13:00",
-     "to": "13:15"
-    }
-   ],
-   "ticket": false,
-   "weather": true
   }
  ],
  "hours": {
-  "dyreparken": "10:00–15:00",
+  "dyreparken": "10:00–13:00",
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "entries": [
+   {
+    "title": "Møt et dyr i Jungelhuset",
+    "venue": "Jungelen",
+    "category": "Dyrepresentasjoner",
+    "times": [
+     {
+      "from": "10:30",
+      "to": "10:45"
+     }
+    ],
+    "ticket": false,
+    "weather": false
+   },
    {
     "title": "Oter",
     "venue": "Nordisk Villmark",
@@ -48,10 +48,23 @@
     ],
     "ticket": false,
     "weather": false
+   },
+   {
+    "title": "Tiger",
+    "venue": "Asia",
+    "category": "Dyrepresentasjoner",
+    "times": [
+     {
+      "from": "13:00",
+      "to": "13:15"
+     }
+    ],
+    "ticket": false,
+    "weather": true
    }
   ],
   "hours": {
-   "dyreparken": "10:00–13:00",
+   "dyreparken": "10:00–15:00",
    "badelandet": null
   }
  }
