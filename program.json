@@ -1,10 +1,10 @@
 {
- "date": "2026-12-25",
- "updated": "2026-12-25T10:54:54.103Z",
+ "date": "2026-12-26",
+ "updated": "2026-12-26T10:26:27.943Z",
  "entries": [
   {
-   "title": "Møt et dyr i Jungelhuset",
-   "venue": "Jungelen",
+   "title": "Møt et av dyrene i Terrariet",
+   "venue": "Terrariet",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -16,7 +16,7 @@
    "weather": false
   },
   {
-   "title": "Oter",
+   "title": "Gaupe",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -43,12 +43,33 @@
   }
  ],
  "hours": {
-  "dyreparken": "10:00–15:00",
+  "dyreparken": "10:00–16:00",
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "entries": [
+   {
+    "title": "En skinnende stjernekonsert med Klara og Gaute",
+    "venue": "KuToppen",
+    "category": "Underholdning",
+    "times": [
+     {
+      "from": "13:30",
+      "to": "13:50"
+     },
+     {
+      "from": "14:30",
+      "to": "14:20"
+     },
+     {
+      "from": "15:30",
+      "to": "15:50"
+     }
+    ],
+    "ticket": false,
+    "weather": false
+   },
    {
     "title": "Møt et av dyrene i Terrariet",
     "venue": "Terrariet",
@@ -63,7 +84,7 @@
     "weather": false
    },
    {
-    "title": "Gaupe",
+    "title": "Ulv",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
@@ -76,8 +97,8 @@
     "weather": false
    },
    {
-    "title": "Tiger",
-    "venue": "Asia",
+    "title": "Løve",
+    "venue": "Afrika",
     "category": "Dyrepresentasjoner",
     "times": [
      {
@@ -87,6 +108,44 @@
     ],
     "ticket": false,
     "weather": true
+   },
+   {
+    "title": "Møt Klara",
+    "venue": "KuToppen",
+    "category": "Underholdning",
+    "times": [
+     {
+      "from": "11:30",
+      "to": "11:50"
+     },
+     {
+      "from": "12:30",
+      "to": "12:50"
+     }
+    ],
+    "ticket": false,
+    "weather": false
+   },
+   {
+    "title": "En skinnende stjernekonsert med Klara og Gaute",
+    "venue": "KuToppen",
+    "category": "Underholdning",
+    "times": [
+     {
+      "from": "13:30",
+      "to": "13:50"
+     },
+     {
+      "from": "14:30",
+      "to": "14:20"
+     },
+     {
+      "from": "15:30",
+      "to": "15:50"
+     }
+    ],
+    "ticket": false,
+    "weather": false
    }
   ],
   "hours": {
