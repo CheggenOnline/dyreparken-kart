@@ -1,7 +1,28 @@
 {
- "date": "2026-12-26",
- "updated": "2026-12-26T10:26:27.943Z",
+ "date": "2026-12-27",
+ "updated": "2026-12-27T10:36:10.174Z",
  "entries": [
+  {
+   "title": "En skinnende stjernekonsert med Klara og Gaute",
+   "venue": "KuToppen",
+   "category": "Underholdning",
+   "times": [
+    {
+     "from": "13:30",
+     "to": "13:50"
+    },
+    {
+     "from": "14:30",
+     "to": "14:20"
+    },
+    {
+     "from": "15:30",
+     "to": "15:50"
+    }
+   ],
+   "ticket": false,
+   "weather": false
+  },
   {
    "title": "Møt et av dyrene i Terrariet",
    "venue": "Terrariet",
@@ -16,7 +37,7 @@
    "weather": false
   },
   {
-   "title": "Gaupe",
+   "title": "Ulv",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -29,8 +50,8 @@
    "weather": false
   },
   {
-   "title": "Tiger",
-   "venue": "Asia",
+   "title": "Løve",
+   "venue": "Afrika",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -40,6 +61,44 @@
    ],
    "ticket": false,
    "weather": true
+  },
+  {
+   "title": "Møt Klara",
+   "venue": "KuToppen",
+   "category": "Underholdning",
+   "times": [
+    {
+     "from": "11:30",
+     "to": "11:50"
+    },
+    {
+     "from": "12:30",
+     "to": "12:50"
+    }
+   ],
+   "ticket": false,
+   "weather": false
+  },
+  {
+   "title": "En skinnende stjernekonsert med Klara og Gaute",
+   "venue": "KuToppen",
+   "category": "Underholdning",
+   "times": [
+    {
+     "from": "13:30",
+     "to": "13:50"
+    },
+    {
+     "from": "14:30",
+     "to": "14:20"
+    },
+    {
+     "from": "15:30",
+     "to": "15:50"
+    }
+   ],
+   "ticket": false,
+   "weather": false
   }
  ],
  "hours": {
@@ -47,7 +106,7 @@
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "entries": [
    {
     "title": "En skinnende stjernekonsert med Klara og Gaute",
@@ -55,36 +114,27 @@
     "category": "Underholdning",
     "times": [
      {
-      "from": "13:30",
-      "to": "13:50"
+      "from": "12:00",
+      "to": "12:20"
      },
      {
-      "from": "14:30",
+      "from": "13:00",
+      "to": "13:20"
+     },
+     {
+      "from": "14:00",
       "to": "14:20"
      },
      {
-      "from": "15:30",
-      "to": "15:50"
+      "from": "15:00",
+      "to": "15:20"
      }
     ],
     "ticket": false,
     "weather": false
    },
    {
-    "title": "Møt et av dyrene i Terrariet",
-    "venue": "Terrariet",
-    "category": "Dyrepresentasjoner",
-    "times": [
-     {
-      "from": "10:30",
-      "to": "10:45"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Ulv",
+    "title": "Gaupe",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
@@ -97,8 +147,8 @@
     "weather": false
    },
    {
-    "title": "Løve",
-    "venue": "Afrika",
+    "title": "Tiger",
+    "venue": "Asia",
     "category": "Dyrepresentasjoner",
     "times": [
      {
@@ -110,17 +160,13 @@
     "weather": true
    },
    {
-    "title": "Møt Klara",
+    "title": "Møt Klara og Gaute",
     "venue": "KuToppen",
     "category": "Underholdning",
     "times": [
      {
-      "from": "11:30",
-      "to": "11:50"
-     },
-     {
-      "from": "12:30",
-      "to": "12:50"
+      "from": "11:00",
+      "to": "11:20"
      }
     ],
     "ticket": false,
@@ -132,16 +178,20 @@
     "category": "Underholdning",
     "times": [
      {
-      "from": "13:30",
-      "to": "13:50"
+      "from": "12:00",
+      "to": "12:20"
      },
      {
-      "from": "14:30",
+      "from": "13:00",
+      "to": "13:20"
+     },
+     {
+      "from": "14:00",
       "to": "14:20"
      },
      {
-      "from": "15:30",
-      "to": "15:50"
+      "from": "15:00",
+      "to": "15:20"
      }
     ],
     "ticket": false,
