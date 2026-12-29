@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "updated": "2026-12-28T12:01:34.385Z",
+ "date": "2026-12-29",
+ "updated": "2026-12-29T11:25:48.878Z",
  "entries": [
   {
    "title": "En skinnende stjernekonsert med Klara og Gaute",
@@ -28,7 +28,20 @@
    "weather": false
   },
   {
-   "title": "Gaupe",
+   "title": "Møt et av dyrene i Terrariet",
+   "venue": "Terrariet",
+   "category": "Dyrepresentasjoner",
+   "times": [
+    {
+     "from": "10:30",
+     "to": "10:45"
+    }
+   ],
+   "ticket": false,
+   "weather": false
+  },
+  {
+   "title": "Oter",
    "venue": "Nordisk Villmark",
    "category": "Dyrepresentasjoner",
    "times": [
@@ -97,7 +110,7 @@
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "entries": [
    {
     "title": "En skinnende stjernekonsert med Klara og Gaute",
@@ -125,20 +138,7 @@
     "weather": false
    },
    {
-    "title": "Møt et av dyrene i Terrariet",
-    "venue": "Terrariet",
-    "category": "Dyrepresentasjoner",
-    "times": [
-     {
-      "from": "10:30",
-      "to": "10:45"
-     }
-    ],
-    "ticket": false,
-    "weather": false
-   },
-   {
-    "title": "Oter",
+    "title": "Jerv",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
@@ -151,8 +151,8 @@
     "weather": false
    },
    {
-    "title": "Tiger",
-    "venue": "Asia",
+    "title": "Løve",
+    "venue": "Afrika",
     "category": "Dyrepresentasjoner",
     "times": [
      {
@@ -202,9 +202,6 @@
     "weather": false
    }
   ],
-  "hours": {
-   "dyreparken": "10:00–16:00",
-   "badelandet": null
-  }
+  "hours": null
  }
 }
