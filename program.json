@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-31T11:22:49.182Z",
+ "date": "2027-01-01",
+ "updated": "2027-01-01T11:35:57.411Z",
  "entries": [
   {
    "title": "Møt et av dyrene i Terrariet",
@@ -29,8 +29,8 @@
    "weather": false
   },
   {
-   "title": "Løve",
-   "venue": "Afrika",
+   "title": "Tiger",
+   "venue": "Asia",
    "category": "Dyrepresentasjoner",
    "times": [
     {
@@ -43,11 +43,11 @@
   }
  ],
  "hours": {
-  "dyreparken": "10:00–15:00",
+  "dyreparken": "10:00–16:00",
   "badelandet": null
  },
  "tomorrow": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "entries": [
    {
     "title": "Møt et av dyrene i Terrariet",
@@ -63,7 +63,7 @@
     "weather": false
    },
    {
-    "title": "Oter",
+    "title": "Gaupe",
     "venue": "Nordisk Villmark",
     "category": "Dyrepresentasjoner",
     "times": [
@@ -89,9 +89,6 @@
     "weather": true
    }
   ],
-  "hours": {
-   "dyreparken": "10:00–16:00",
-   "badelandet": null
-  }
+  "hours": null
  }
 }
